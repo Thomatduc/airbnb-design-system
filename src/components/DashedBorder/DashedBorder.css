@@ -1,0 +1,5 @@
+.ds-dashed-border {
+  border: 1px dashed var(--dashed-border-color, var(--color-accent-02));
+  border-radius: var(--dashed-border-radius, calc(var(--spacing) * 2));
+  overflow: hidden;
+}
